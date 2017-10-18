@@ -30,7 +30,7 @@
  
   * 六大原则，23种设计模式，创建型，结构型，行为型  实践+理解+经典demo
 
-  > 参考：《设计模式之禅》 《android 源码设计模式解析与实战》 [simple-android-framework-exchange(https://github.com/simple-android-framework-exchange/android_design_patterns_analysis.git)
+  > 参考：《设计模式之禅》 《android 源码设计模式解析与实战》 [simple-android-framework-exchange](https://github.com/simple-android-framework-exchange/android_design_patterns_analysis.git)
 [java-design-patterns](https://github.com/iluwatar/java-design-patterns.git)
 
 ### 4.架构层
